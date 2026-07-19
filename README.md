@@ -1,8 +1,12 @@
 # Hello, I'm Sai Amirthesh!  
 
+
+<div align="center">
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&lines=Backend+Engineer;Java+%7C+SpringBoot+%7C+System+Design;Building+Enterprise-Grade+Solutions;AI%2FGenAI+Explorer)](https://git.io/typing-svg)
+  
+</div>
 
 Welcome to my GitHub! I'm a **Computer Science enthusiast** passionate about **Backend Development, System Design, and Enterprise Solutions**. I specialize in building robust, scalable Java/SpringBoot applications with a focus on clean architecture and production-readiness.
 
@@ -115,6 +119,14 @@ Welcome to my GitHub! I'm a **Computer Science enthusiast** passionate about **B
 
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SaiAmirthesh&theme=github-compact)](https://github.com/SaiAmirthesh/github-readme-activity-graph)
 
+---
+
+# Github StatCard
+
+<div align="center">
+<a href="https://gitfut.com/torvalds"><img src="https://gitfut.com/SaiAmirthesh.png" width="240" alt="GitFut card"></a>
+</div>
+  
 ---
 
 #  Let's Connect & Collaborate
