@@ -114,13 +114,6 @@ Welcome to my GitHub! I'm a **Computer Science enthusiast** passionate about **B
 </div>
 
 
-
-#  GitHub Statistics
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SaiAmirthesh&theme=github-compact)](https://github.com/SaiAmirthesh/github-readme-activity-graph)
-
----
-
 # Github StatCard
 
 <div align="center">
