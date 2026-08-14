@@ -1,30 +1,14 @@
-# Hello, I'm Sai Amirthesh!  
+# Hi, I'm Sai Amirthesh
 
+**I am a Java & Spring Boot Backend Developer** interested in building scalable, maintainable, and production-ready backend systems.
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&lines=Backend+Engineer;Java+%7C+SpringBoot+%7C+System+Design;Building+Enterprise-Grade+Solutions;AI%2FGenAI+Explorer)](https://git.io/typing-svg)
-  
-</div>
-
-Welcome to my GitHub! I'm a **Computer Science enthusiast** passionate about **Backend Development, System Design, and Enterprise Solutions**. I specialize in building robust, scalable Java/SpringBoot applications with a focus on clean architecture and production-readiness.
-
----
-#  What I'm Currently Focused On
-
--  **Enterprise Backend Development** with Spring Boot & Spring Cloud
--  **AI-Powered Applications** leveraging LLMs and RAG patterns
--  **Database Design & Optimization** (PostgreSQL, MySQL, NoSQL)
--  **Security & Authentication** (Spring Security, JWT, OAuth2)
+I enjoy working with backend architecture, REST APIs, databases, system design, and enterprise software development.
 
 ---
 
-# 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
-
-### Languages
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" />
 <img width="15" />
@@ -37,9 +21,7 @@ Welcome to my GitHub! I'm a **Computer Science enthusiast** passionate about **B
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="45" />
 <img width="15" />
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/typescript.png" height="45" />
-
-### Backend & APIs
-
+<img width="15" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="45" />
 <img width="15" />
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/spring_boot.png" height="45" />
@@ -57,10 +39,7 @@ Welcome to my GitHub! I'm a **Computer Science enthusiast** passionate about **B
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/rest.png" height="45" />
 <img width="15" />
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/swagger.png" height="45" />
-
-
-### Databases & ORM
-
+<img width="15" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" height="45" />
 <img width="15" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="45" />
@@ -72,66 +51,24 @@ Welcome to my GitHub! I'm a **Computer Science enthusiast** passionate about **B
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/hibernate.png" height="45" />
 <img width="15" />
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/supabase.png" height="45" />
-
-### Frontend
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" height="45" />
 <img width="15" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="45" />
-<img width="15" />
-<img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/redux.png" height="45" />
-<img width="15" />
-<img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/shadcn_ui.png" height="45" />
-<img width="15" />
-<img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/expo.png" height="45" />
-
-
-### DevOps & Messaging
-
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="45" />
 <img width="15" />
 <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" height="45" />
 <img width="15" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" />
 
-
-### AI / ML & Data
-
-
-<img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/langchain_icon.png" height="45" />
-<img width="15" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="45" />
-<img width="15" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45" />
-<img width="15" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="45" />
-<img width="15" />
-<img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/streamlit.png" height="45" />
+</div>
 
 ---
 
-</div>
-
-
-# Github StatCard
+## Let's Connect
 
 <div align="center">
-<a href="https://gitfut.com/torvalds"><img src="https://gitfut.com/SaiAmirthesh.png" width="240" alt="GitFut card"></a>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white\&style=for-the-badge)](https://www.linkedin.com/in/sai-amirthesh)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github\&logoColor=white\&style=for-the-badge)](https://github.com/SaiAmirthesh)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white\&style=for-the-badge)](mailto:saiamirthesh8419@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA500?logo=leetcode\&logoColor=white\&style=for-the-badge)](https://leetcode.com/u/SaiAmirthesh/)
+
 </div>
-  
----
-
-#  Let's Connect & Collaborate
-
-I'm passionate about discussing architecture decisions, learning from others, and building amazing things together!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](www.linkedin.com/in/sai-amirthesh)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white&style=for-the-badge)](https://github.com/SaiAmirthesh)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:saiamirthesh8419@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA500?logo=leetcode&logoColor=white&style=for-the-badge)](https://leetcode.com/u/SaiAmirthesh/)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=SaiAmirthesh&icon=0&color=0)](https://visitcount.itsvg.in)
-
