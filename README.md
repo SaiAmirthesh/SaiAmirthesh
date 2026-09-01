@@ -1,8 +1,33 @@
-# Hi, I'm Sai Amirthesh
+<table>
+<tr>
+<td width="45%" align="center">
 
-**I am a Java & Spring Boot Backend Developer** interested in building scalable, maintainable, and production-ready backend systems.
+<img
+  src="https://media1.tenor.com/m/NqAx6f6FTa8AAAAC/pixel-hollow.gif"
+  width="90%"
+  height="450"
+  alt="Hollow Knight"
+/>
 
+</td>
+
+<td width="55%" valign="center">
+
+<h1>Hi, I'm Sai Amirthesh</h1>
+
+<p>
+<strong>Java & Spring Boot Backend Developer</strong>
+</p>
+
+<p>
+I am interested in building scalable, maintainable, and production-ready backend systems.
+<br><br>
 I enjoy working with backend architecture, REST APIs, databases, system design, and enterprise software development.
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
